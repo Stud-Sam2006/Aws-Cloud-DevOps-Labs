@@ -113,3 +113,25 @@ This hands-on lab helped me understand the fundamentals of AWS networking and ap
 I gained practical experience in creating a custom VPC, launching an EC2 instance inside it, establishing SSH connectivity, running a Python HTTP Server, and configuring Security Group inbound rules.
 
 This practical exercise strengthened my understanding of AWS networking and cloud-based application hosting.
+
+## 9. Screenshots
+
+### Custom VPC
+![VPC Details](Screenshots/VPC-details.png)
+
+### SSH Connection
+![SSH Connection](Screenshots/VPC-Resource-map.png)
+
+### EC2 Instance
+![EC2 Instance](Screenshots/EC2-instance.png)
+
+### Security Group Configuration
+![Security Group](Screenshots/allow-port-8000.png)
+
+### Python HTTP Server
+![Python Server](Screenshots/Python-server.png)
+
+
+
+
+
