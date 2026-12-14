@@ -137,3 +137,23 @@ This hands-on lab helped me understand how to deploy Jenkins on an AWS EC2 insta
 I gained practical experience in Linux package management, SSH connectivity, Java installation, Jenkins installation, and AWS Security Group configuration.
 
 This lab was an important step in understanding how DevOps tools can be hosted and managed on cloud infrastructure.
+
+
+## Screenshots
+
+### EC2 Instance Launch
+![Launch EC2 Instance](Screenshots/Launch%20instance.png)
+
+### EC2 Instance Details
+![EC2 Instance Details](Screenshots/Instance%20summary.png)
+
+### Unlock Jenkins
+![Unlock Jenkins](Screenshots/Unlock%20Jenkins.png)
+
+### Jenkins Setup
+![Jenkins Setup](Screenshots/Deploy%20Jenkins.png)
+
+
+
+
+
