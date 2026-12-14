@@ -67,6 +67,15 @@ Through this hands-on lab, I learned:
 
 This hands-on lab helped me understand the fundamentals of AWS Identity and Access Management.
 
+
+## Screenshots
+
+### IAM User
+![IAM User](Screenshots/iam-user.png)
+
+### Development Group
+![Development Group](Screenshots/development-group.png)
+
 I gained practical experience in creating users, managing groups, attaching policies, and understanding how permissions control access to AWS resources.
 
 This was my first step towards learning AWS Cloud Engineering and Security.
