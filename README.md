@@ -76,25 +76,26 @@ Built an architecture using an Application Load Balancer and multiple EC2 instan
 ## 📂 Repository Structure
 
 ``` text
-Aws-cloud-devops-labs/
+
+Aws-Cloud-DevOps-Labs/
 │
-├── README.md
+├── Day-01-IAM/
 │
-├── AWS/
-│   ├── Day-01-IAM/
-│   ├── Day-02-EC2/
-│   ├── Day-03-EC2-Project/
-│   ├── Day-04-VPC/
-│   ├── Day-05-Security-Groups/
-│   ├── Day-06-NACL/
-│   ├── Day-07-VPC-Project/
-│   ├── Day-08-Route53/
-│   └── Day-09-Load-Balancing/
+├── Day-02-EC2 Jenkins Installation/
 │
-└── Projects/
-    ├── EC2-Web-Server/
-    ├── VPC-Networking/
-    └── ALB-High-Availability/
+├── Day-03-VPC-python-server/
+│
+├── Day-04-VPC-Security-Group-and-Network-ACLs/
+│
+├── Day-05-Route53/
+│
+├── Day-06-S3/         
+│
+├── Project-01/
+│   ├── Screenshots/
+│   └── README.md
+│
+└── README.md
 ```
 
 *The repository structure will continue to evolve as I learn and implement new technologies.*
